@@ -1,4 +1,4 @@
-##Lektion 19/03/21
+## Lektion 19/03/21
 Idag blev jag klar med cart sidan, jag ska bara lägga till faktiskt content och lägga till bilder. Nav baren blev helt klart, med fungerande länkar och liknande, och blev i princip klar med layouten för kategori sidorna, jag ska bara copy pastea lite grejer och sen är jag klar med dom.
 
 Det jag ska göra nästa lekton är att göra en sida för en vara och sedan börja på desktop.
