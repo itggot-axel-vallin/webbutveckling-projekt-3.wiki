@@ -1,3 +1,8 @@
+## Lektion 19/03/28
+Idag blev jag klar med hela mobile layouten, och index layouten på desktop, samt lite på categories sidan på desktop.
+
+Hela lektionen gick väldigt bra och jag är overall nöjd med mina framsteg
+
 ## Lektion 19/03/21
 Idag blev jag klar med cart sidan, jag ska bara lägga till faktiskt content och lägga till bilder. Nav baren blev helt klart, med fungerande länkar och liknande, och blev i princip klar med layouten för kategori sidorna, jag ska bara copy pastea lite grejer och sen är jag klar med dom.
 
